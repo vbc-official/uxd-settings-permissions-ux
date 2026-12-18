@@ -1,0 +1,17 @@
+{
+  "name": "uxd-settings-permissions-ux",
+  "displayName": "Designing Clear Role Permissions, Billing, and Account Settings UI (Thiết kế giao diện phân quyền RBAC, thanh toán và cài đặt tài khoản rõ ràng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-settings-permissions-ux",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Clear Role Permissions, Billing, and Account Settings UI | Thiết kế giao diện phân quyền RBAC, thanh toán và cài đặt tài khoản rõ ràng - Kiến trúc màn hình cài đặt tự giải",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-settings-permissions-ux (Thiết kế giao diện phân quyền RBAC, thanh toán và cài đặt tài khoản rõ ràng) to my current task",
+    "Validate inputs and checklist for uxd-settings-permissions-ux"
+  ]
+}
